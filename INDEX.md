@@ -17,6 +17,10 @@
 ## Vazby
 [ZoO 128/2000](/home/vojtech/Komentar-ZoO-128-2000/), [ZoK 129/2000](/home/vojtech/Komentar-ZoK-129-2000/), [ZHMP 131/2000](/home/vojtech/Komentar-ZHMP-131-2000/), 218/2000 (RP-stát), 420/2004 (audit ÚSC), 23/2017 (rozpočtová odpovědnost).
 
+## Právní modality
+
+- [PRAVNI-MODALITY.md](PRAVNI-MODALITY.md) — výklad příkazů, zákazů, dovolení, zmocnění, oprávnění a povinností, domněnek a fikcí použitých v předpisu.
+
 ## Zásady z místní judikatury
 
 - [ZASADY.md](ZASADY.md) — právní zásady a judikatorní teze extrahované výhradně z místní složky `judikatura/`, bez mazání existujících citací.
