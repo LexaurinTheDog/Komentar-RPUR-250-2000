@@ -139,3 +139,124 @@ Pro výklad konkrétního ustanovení proto nestačí vyhledat samotný normativ
 | Zmocnění | uloží; určí; vydá | [§ 10a](https://e-sbirka.gov.cz/sb/2000/250#par_10a); [§ 19](https://e-sbirka.gov.cz/sb/2000/250#par_19); [§ 22](https://e-sbirka.gov.cz/sb/2000/250#par_22); [§ 24](https://e-sbirka.gov.cz/sb/2000/250#par_24); [§ 26](https://e-sbirka.gov.cz/sb/2000/250#par_26) |
 | Oprávnění a povinnost | musí; jsou povinny; je povinen | [§ 3](https://e-sbirka.gov.cz/sb/2000/250#par_3); [§ 13](https://e-sbirka.gov.cz/sb/2000/250#par_13); [§ 14](https://e-sbirka.gov.cz/sb/2000/250#par_14); [§ 17](https://e-sbirka.gov.cz/sb/2000/250#par_17); [§ 19](https://e-sbirka.gov.cz/sb/2000/250#par_19) |
 | Domněnky, fikce a účinkové konstrukce | považuje se za; platí, že | [§ 7](https://e-sbirka.gov.cz/sb/2000/250#par_7); [§ 8](https://e-sbirka.gov.cz/sb/2000/250#par_8); [§ 22](https://e-sbirka.gov.cz/sb/2000/250#par_22) |
+
+---
+
+<!-- VYKLAD-RIHA-MODALITY -->
+## Systematické zpracování právních modalit (rozšířený výklad)
+
+> Rozšířený, systematicky členěný rozbor modalit v předpisu zákon č. 250/2000 Sb., o rozpočtových pravidlech územních rozpočtů (RP-ÚR) — doplňuje výše uvedený přehled. Klasifikace je provedena na doslovném znění citovaném v repu; judikatorní ilustrace pocházejí výhradně z místních zdrojů (složka [judikatura/](judikatura/README.md)). Souvislost se zásadami viz [ZASADY.md](ZASADY.md).
+
+### Teorie právních modalit — nauka
+
+Právní modality jsou způsoby, jimiž norma spojuje s určitým jednáním deontický status. Nauka rozlišuje **objektivní modality** — příkaz (norma jednání ukládá), zákaz (norma jednání zapovídá) a dovolení (norma jednání umožňuje, aniž je ukládá) — jako tři základní deontické operátory, mezi nimiž platí vztahy vzájemné definovatelnosti (zákaz = příkaz opomenutí; dovolení = negace zákazu). Zvláštní postavení mají **zmocnění (kompetenční normy)**: neukládají ani nezakazují chování adresátům, nýbrž zakládají a vymezují pravomoc a působnost orgánu veřejné moci určitým způsobem rozhodovat či konat. V předpisu o rozpočtových pravidlech územních rozpočtů jsou kompetenční normy nosnou konstrukcí — určují, který orgán územního samosprávného celku (dále „ÚSC") schvaluje rozpočet, provádí jeho rozpis, ukládá odvod a penále apod.
+
+**Subjektivní modality** popisují tentýž normativní vztah z pohledu jeho účastníků: **oprávnění** (subjektivní právo něčeho se domáhat či něco činit) a **povinnost** (právně vynutitelná nutnost konat, zdržet se či strpět). Mezi nimi platí zásada **korelativity** — oprávnění jednoho subjektu zpravidla odpovídá povinnost subjektu druhého (participačnímu právu občana uplatnit připomínky k návrhu rozpočtu odpovídá povinnost ÚSC návrh zveřejnit a připomínky umožnit). Korelativita však není absolutní: řada veřejnoprávních povinností (např. povinnost dát si přezkoumat hospodaření) je konstruována objektivně, bez protějšího soukromého oprávnění.
+
+**Normativní výrazy** jsou jazykové signály modality v textu předpisu. Příkaz nese obraty typu „povinně se řídí", „provádí se neprodleně", „je povinen"; zákaz „nesmí", „lze provést pouze"; dovolení „může"; oprávnění „mohou uplatnit"; zmocnění „rozhoduje", „stanoví". Přesná identifikace normativního výrazu je předpokladem správného výkladu — zejména rozlišení, zda „může" zakládá volné uvážení (dovolení/diskrece), či skryté oprávnění spojené s povinností je vykonat.
+
+**Domněnky a fikce** jsou nástroje právní techniky pracující s (ne)dokazovanými skutečnostmi. Domněnka vyvratitelná (praesumptio iuris) stanoví, co se má za prokázané, dokud není prokázán opak, a přesouvá **důkazní břemeno**; domněnka nevyvratitelná (praesumptio iuris et de iure) opak nepřipouští. **Fikce** naopak prohlašuje za existující (nebo neexistující) něco, o čem je známo, že tomu tak fakticky není — nařizuje hledět na skutečnost „jako by" nastala či nenastala. V RP-ÚR má tuto povahu například pravidlo, podle nějž se v rozsahu provedené nápravy hledí na porušení rozpočtové kázně, jako by nenastalo.
+
+### Příkaz
+
+Příkaz je v RP-ÚR jádrem rozpočtové disciplíny. Ukládá pozitivní konání, jehož nesplnění je porušením zákonné povinnosti se sankčními důsledky. Charakteristické je pojetí schváleného rozpočtu jako **závazného ukazatele, jímž se povinně řídí** výkonné orgány ÚSC, jím zřízené právnické osoby i příjemci prostředků z rozpočtu — rozpočet zde není pouhým plánem, nýbrž normativně závazným rámcem hospodaření.
+
+Příkazová modalita se dále projevuje v procesní ose rozpočtového cyklu: po schválení rozpočtu **se jeho rozpis provádí neprodleně** (§ 14 odst. 1), čímž zákon vynucuje bezodkladné převedení schváleného rozpočtu do podrobné závazné skladby. Kompetenčně-imperativní povahu má i to, že ÚSC **vykonává kontrolu** hospodaření jím zřízených nebo založených právnických osob (§ 15 odst. 2) — jde o nedelegovatelnou povinnost zřizovatele, nikoli o pouhou možnost.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 12 odst. 2 | jimiž se povinně řídí | „schválený rozpočet vyjadřuje závazné ukazatele, jimiž se povinně řídí" | Schválený rozpočet zavazuje výkonné orgány, právnické osoby ÚSC i příjemce dotací závaznými ukazateli — jádro rozpočtové disciplíny. |
+| § 14 odst. 1 | rozpis provádí neprodleně | „Po schválení rozpočtu v zastupitelstvu územního samosprávného celku a orgánech svazku obcí se jeho rozpis provádí neprodleně" | Ukládá bezodkladně převést schválený rozpočet do podrobné skladby — můstek mezi schválením a hospodařením podřízených subjektů. |
+| § 15 odst. 2 | vykonává kontrolu | „Územní samosprávný celek a svazek obcí vykonává kontrolu hospodaření jím zřízených nebo založených právnických osob" | Zakládá nedelegovatelnou povinnost zřizovatele kontrolovat hospodaření svých příspěvkových organizací a obchodních společností. |
+
+- *NSS* [55 A 25/2018 - 35](judikatura/NSS-55-A-25-2018-35.md) — rozsudek z 15. 8. 2019, ke kontrolní kompetenci zřizovatele dle § 15 odst. 2
+  > „to, že územní samosprávný celek, v projednávaném případě správní orgán I. stupně, je oprávněn vykonávat kontrolu hospodaření jím zřízené příspěvkové organizace, neznamená, že by disponoval veškerými doklady souvisejícími s hospodařením příspěvkové organizace"
+- *NSS* [52 A 6/2021 - 42](judikatura/NSS-52-A-6-2021-42.md) — rozsudek z 17. 9. 2021, k imperativnímu určení příjmů promítanému do rozpočtu dle § 7
+  > „Rozpočtové určení příjmů z pokut na úseku bezpečnosti a plynulosti silničního provozu je stanoveno §125e odst. 2 zákona o silničním provozu nezávisle na vůli správních orgánů a jejich uvedení do příslušných rozpočtových rubrik (odhad očekáváných příjmů) je obcím uloženo právní úpravou, kterou se řídí hospodaření územně samosprávných celků (srov. § 7 zákona č. 250/2000 Sb., o rozpočtových pravidlech územních rozpočtů, ve znění pozdějších předpisů)"
+
+### Zákaz
+
+Zákaz v RP-ÚR chrání rozpočtovou odpovědnost a fiskální kázeň tím, že určité jednání zapovídá — buď absolutně, nebo s taxativně vymezenou výjimkou. Prototypem je **fiskální brzda** v rozpočtovém provizoriu: měsíční výdaje zadluženého ÚSC **nesmí překročit** jednu dvanáctinu výdajů rozpočtu schváleného pro předchozí rok (§ 13 odst. 4). Zákaz zde brání eskalaci výdajového základu v období, kdy chybí řádně schválený rozpočet.
+
+Druhou technikou je zákaz vyjádřený restriktivním obratem **„lze provést pouze"**: rozpočtově nezajištěný výdaj lze dodatečně (ex post) podložit rozpočtovým opatřením **pouze** při živelní pohromě nebo havárii ohrožující životy a majetek (§ 16 odst. 4). Norma tak zapovídá dodatečné krytí výdajů mimo krizové situace a nepřímo vynucuje předběžné rozpočtové zajištění každého výdaje.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 13 odst. 4 | nesmí překročit | „nesmí měsíční výdaje územního samosprávného celku stanovené v pravidlech rozpočtového provizoria překročit jednu dvanáctinu výdajů rozpočtu schváleného pro předchozí rozpočtový rok" | Zadluženému ÚSC v režimu fiskální brzdy zapovídá zvyšovat výdajový základ nad 1/12 loňských výdajů, čímž chrání rozpočtovou odpovědnost. |
+| § 16 odst. 4 | lze provést pouze | „Po provedení rozpočtově nezajištěného výdaje lze rozpočtové opatření provést pouze při živelní pohromě nebo havárii ohrožující životy a majetek" | Zakazuje dodatečné (ex post) rozpočtové opatření s výjimkou taxativně vymezených mimořádných situací, čímž vynucuje předběžné krytí výdajů. |
+
+### Dovolení
+
+Dovolení dává adresátu právem aprobovanou možnost jednat, aniž mu to ukládá; typickým výrazem je **„může"**. V RP-ÚR plní dovolení funkci flexibility hospodaření: rozpočet **může být** po schválení změněn z organizačních, metodických a věcných důvodů (§ 16 odst. 1), což umožňuje pružně reagovat na vývoj hospodaření, aniž by byla dotčena závaznost schváleného rozpočtu jako celku.
+
+Dovolení může mít i zajišťovací (ochrannou) funkci. Při podezření na porušení rozpočtové kázně **může** poskytovatel prostředky **pozastavit** až do výše předpokládaného odvodu (§ 22 odst. 5) — jde o diskrečně užívaný nástroj, který poskytovateli umožňuje předběžně zadržet plnění ještě před pravomocným rozhodnutím o odvodu. Volba slova „může" zde zakládá správní uvážení, jehož výkon je přezkoumatelný z hlediska mezí a smyslu zákona.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 16 odst. 1 | může být změněn | „Rozpočet může být po jeho schválení změněn z důvodu" | Umožňuje po schválení měnit rozpočet z organizačních, metodických a věcných důvodů, a tím pružně reagovat na vývoj hospodaření. |
+| § 22 odst. 5 | může pozastavit | „Při podezření na porušení rozpočtové kázně může poskytovatel peněžních prostředků pozastavit jejich poskytnutí, a to až do výše předpokládaného odvodu" | Dává poskytovateli zajišťovací nástroj — může zadržet prostředky do výše hrozícího odvodu ještě před pravomocným rozhodnutím. |
+
+- *NSS* [30 Af 13/2015 - 83](judikatura/NSS-30-Af-13-2015-83.md) — rozsudek z 22. 2. 2017, k formám, jimiž se dovolená změna rozpočtu podle § 16 provádí
+  > „Tento závěr je podepřen též dikcí ustanovení § 16 odst. 3 zákona č. 250/2000 Sb., o rozpočtových pravidlech územních rozpočtů, ve kterém jsou definovány tři formy rozpočtových opatření, kterými se změny rozpočtu provádějí"
+
+### Zmocnění (kompetenční normy)
+
+Zmocnění nesměřuje k chování adresátů, nýbrž **zakládá pravomoc a působnost orgánu** rozhodovat či konat určitým způsobem. Kompetenční normy jsou v RP-ÚR nezbytné pro fungování sankčního mechanismu rozpočtové kázně: o uložení odvodu a penále za porušení rozpočtové kázně **rozhoduje v samostatné působnosti** obecní, resp. krajský úřad (§ 22 odst. 9). Norma svěřuje pravomoc konkrétnímu orgánu a současně určuje režim, v němž je vykonávána (samostatná působnost), čímž vymezuje i hranice dozoru a přezkumu.
+
+Kompetenční povaha těchto norem má praktické důsledky: nedostatek pravomoci či nesprávné určení působnosti zakládá vadu, k níž se přihlíží z úřední povinnosti; zmocnění nelze extenzivně dotvářet nad rámec zákonného vymezení.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 22 odst. 9 | rozhoduje v samostatné působnosti | „O uložení odvodu a penále podle odstavců 4 až 8 za porušení rozpočtové kázně rozhoduje v samostatné působnosti" | Kompetenční norma svěřující rozhodování o odvodu a penále obecnímu/krajskému úřadu v samostatné působnosti. |
+
+### Oprávnění a povinnost
+
+Oprávnění a povinnost jsou párové subjektivní modality. Prototypem **oprávnění** je participační právo: připomínky k návrhu rozpočtu **mohou** občané ÚSC **uplatnit** písemně ve lhůtě stanovené při jeho zveřejnění (§ 11 odst. 3). Jde o subjektivní právo účastnit se tvorby rozpočtu, korelativně provázané s povinností ÚSC návrh zveřejnit (a umožnit tak jeho účinné projednání).
+
+**Povinnost** je v předpisu konstruována převážně objektivně. Osoba, která porušila rozpočtovou kázeň, **je povinna provést odvod** za porušení rozpočtové kázně do rozpočtu, z něhož jí byly prostředky poskytnuty (§ 22 odst. 4) — jde o odpovědnost nezaviněnou, u níž se zavinění nezkoumá. Objektivní charakter má i povinnost ÚSC a svazku obcí **dát si přezkoumat** své hospodaření za uplynulý kalendářní rok (§ 17 odst. 4), jejímž výstupem je zpráva tvořící nezbytnou součást závěrečného účtu.
+
+| Ustanovení | Modalita | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- | --- |
+| § 11 odst. 3 | oprávnění | mohou uplatnit | „Připomínky k návrhu rozpočtu mohou občané příslušného územního samosprávného celku uplatnit písemně ve lhůtě stanovené při jeho zveřejnění" | Zakládá subjektivní participační právo občanů vyjádřit se k návrhu rozpočtu, provázané s povinným 15denním zveřejněním. |
+| § 22 odst. 4 | povinnost | je povinna provést odvod | „Fyzická nebo právnická osoba, která porušila rozpočtovou kázeň, je povinna provést odvod za porušení rozpočtové kázně do rozpočtu, z něhož jí byly peněžní prostředky poskytnuty" | Ukládá porušiteli objektivní (nezaviněnou) povinnost odvést prostředky zpět do rozpočtu poskytovatele — základ veřejnoprávní fiskální odpovědnosti. |
+| § 17 odst. 4 | povinnost | jsou povinny dát si přezkoumat | „Územní samosprávný celek a svazek obcí jsou povinny dát si přezkoumat své hospodaření za uplynulý kalendářní rok" | Zakotvuje povinný externí kontrolní mechanismus, jehož výstup (zpráva) je nezbytnou součástí závěrečného účtu. |
+
+- *NSS* [60 Af 8/2022 - 120](judikatura/NSS-60-Af-8-2022-120.md) — rozsudek z 5. 9. 2023, k objektivní (nezaviněné) povaze odvodové povinnosti dle § 22
+  > „porušení rozpočtové kázně není přestupkem, a tudíž zavinění není správcem daně v řízení o odvodu za porušení rozpočtové kázně zkoumáno. Zadržováním finančních prostředků ve smyslu § 22 odst. 3 zákona č. 250/2000 Sb. je třeba rozumět objektivní stav jejich nevrácení, tudíž skutečnost, zda žalobkyně měla či neměla prostředky v dané výši k dispozici, či zda měla možnost s nimi disponovat, tudíž nemůže být z hlediska naplnění jednání charakterizujícího danou skutkovou podstatu relevantní"
+- *NSS* [30 Ad 12/2018 - 33](judikatura/NSS-30-Ad-12-2018-33.md) — rozsudek z 30. 11. 2020, ke schvalování závěrečného účtu navazujícího na povinné přezkoumání hospodaření dle § 17
+  > „Závěrečný účet dobrovolného svazku obcí schvaluje orgán svazku určený ve stanovách, nikoliv zastupitelstva členských obcí (§ 17 odst. 5 zákona č. 250/2000 Sb., o rozpočtových pravidlech). Poté, co je závěrečný účet příslušným orgánem schválen, předkládá se zastupitelstvům členských obcí; ta jej však již neschvalují, účelem je pouze seznámení zastupitelů se schváleným závěrečným účtem"
+
+### Domněnky a fikce
+
+Fikce v RP-ÚR slouží k proporcionálnímu zmírnění jinak drakonických fiskálních následků porušení rozpočtové kázně. V rozsahu, v jakém příjemce dotace provedl opatření k nápravě, **platí, že nedošlo k porušení** rozpočtové kázně (§ 22 odst. 6). Právní technika zde nařizuje hledět na porušení — o němž je zřejmé, že fakticky nastalo — jako by v daném rozsahu nenastalo; příjemce, který napraví pochybení, tak není zatížen odvodem v rozsahu nápravy.
+
+Tato fikce dotváří objektivně konstruovanou odpovědnost za porušení rozpočtové kázně (§ 22 odst. 4) o korekční prvek: odpovědnost je sice nezaviněná, avšak její následky lze aktivním nápravným jednáním zpětně eliminovat. Fikce tím vyvažuje přísnost odvodového mechanismu a motivuje příjemce k nápravě namísto sankce.
+
+| Ustanovení | Normativní výraz | Znění (fragment) | Význam |
+| --- | --- | --- | --- |
+| § 22 odst. 6 | platí, že nedošlo k porušení | „V rozsahu, v jakém příjemce dotace provedl opatření k nápravě, platí, že nedošlo k porušení rozpočtové kázně" | Právní fikce zmírňující fiskální drakoničnost — provede-li příjemce nápravu, na porušení rozpočtové kázně se v daném rozsahu hledí, jako by nenastalo. |
+
+- *NSS* [22 Af 65/2013 - 46](judikatura/NSS-22-Af-65-2013-46.md) — rozsudek z 23. 4. 2015, k reparační (nikoli sankční) povaze odvodu, na niž fikce nápravy navazuje
+  > „Porušení rozpočtové kázně nelze posuzovat principy, jimiž se řídí správní trestání v důsledku spáchání správních deliktů (§ 22a zákona č. 250/2000 Sb.). Při porušení rozpočtové kázně je cílem vrácení poskytnuté dotace, která nebyla použita v souladu s účelem jejího poskytnutí. Vrácení dotace nemá charakter správního trestání, a proto je majetková situace subjektu, kterému byla tato povinnost uložena, irelevantní"
+
+### Modality v systému předpisu — jak se v klíčových institutech kombinují
+
+**Rozpočtový cyklus (§ 12 → § 14).** Institut závaznosti rozpočtu spojuje příkaz a jeho procesní vynucení: schválený rozpočet vyjadřuje závazné ukazatele, **jimiž se povinně řídí** (§ 12 odst. 2), a jeho **rozpis se provádí neprodleně** (§ 14 odst. 1). Příkaz obsahový (závaznost ukazatelů) tak nabývá reálné účinnosti až prostřednictvím příkazu procesního (neprodlený rozpis do podřízených subjektů).
+
+**Rozpočtové provizorium a rozpočtová opatření (§ 13 → § 16).** Zde se stýká zákaz s dovolením. Dokud není rozpočet schválen, platí zákaz — výdaje **nesmí překročit** 1/12 loňských výdajů (§ 13 odst. 4). Po schválení nastupuje dovolení — rozpočet **může být změněn** (§ 16 odst. 1) — ovšem znovu ohraničené zákazem: dodatečné rozpočtové opatření k nezajištěnému výdaji **lze provést pouze** v krizových situacích (§ 16 odst. 4). Institut změny rozpočtu je tedy dovolením sevřeným mezi dvěma zákazy.
+
+**Rozpočtová kázeň (§ 22).** Sankční institut kombinuje všechny základní modality. Objektivní **povinnost provést odvod** (§ 22 odst. 4) je doplněna dovolením poskytovatele **pozastavit** poskytnutí (§ 22 odst. 5) jako zajišťovacím nástrojem, kompetenčním **zmocněním** rozhodovat o odvodu a penále v samostatné působnosti (§ 22 odst. 9) a **fikcí** vylučující porušení v rozsahu nápravy (§ 22 odst. 6). Povinnost, dovolení, zmocnění a fikce zde tvoří jeden provázaný odpovědnostní mechanismus.
+
+**Kontrola a přezkoumání (§ 15 → § 17).** Příkaz zřizovateli **vykonávat kontrolu** hospodaření zřízených osob (§ 15 odst. 2) se doplňuje s objektivní **povinností dát si přezkoumat** vlastní hospodaření (§ 17 odst. 4). Vnitřní (kontrola podřízených) a vnější (přezkoumání sebe sama) rovina dohledu se tak systémově doplňují.
+
+### Přehledová tabulka — modalita → typické normativní výrazy → reprezentativní ustanovení
+
+| Modalita | Typické normativní výrazy | Reprezentativní ustanovení |
+| --- | --- | --- |
+| Příkaz | „jimiž se povinně řídí", „provádí se neprodleně", „vykonává kontrolu" | § 12 odst. 2; § 14 odst. 1; § 15 odst. 2 |
+| Zákaz | „nesmí překročit", „lze provést pouze" | § 13 odst. 4; § 16 odst. 4 |
+| Dovolení | „může být změněn", „může pozastavit" | § 16 odst. 1; § 22 odst. 5 |
+| Zmocnění (kompetence) | „rozhoduje v samostatné působnosti" | § 22 odst. 9 |
+| Oprávnění | „mohou uplatnit" | § 11 odst. 3 |
+| Povinnost | „je povinna provést odvod", „jsou povinny dát si přezkoumat" | § 22 odst. 4; § 17 odst. 4 |
+| Domněnka/fikce | „platí, že nedošlo k porušení" | § 22 odst. 6 |
